@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/HariK0/Leeting/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HariK0/Leeting/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/HariK0/Leeting/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/HariK0/Leeting/tree/master/1140-stone-game-ii) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HariK0/Leeting/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0412-fizz-buzz](https://github.com/HariK0/Leeting/tree/master/0412-fizz-buzz) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HariK0/Leeting/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/HariK0/Leeting/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/HariK0/Leeting/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/HariK0/Leeting/tree/master/0412-fizz-buzz) |
 | [1260-shift-2d-grid](https://github.com/HariK0/Leeting/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/HariK0/Leeting/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
