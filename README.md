@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HariK0/Leeting/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/HariK0/Leeting/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HariK0/Leeting/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/HariK0/Leeting/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/HariK0/Leeting/tree/master/0283-move-zeroes) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/HariK0/Leeting/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/HariK0/Leeting/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HariK0/Leeting/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/HariK0/Leeting/tree/master/1331-rank-transform-of-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HariK0/Leeting/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
