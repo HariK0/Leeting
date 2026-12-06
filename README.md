@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/HariK0/Leeting/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HariK0/Leeting/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/HariK0/Leeting/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/HariK0/Leeting/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/HariK0/Leeting/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/HariK0/Leeting/tree/master/0283-move-zeroes) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/HariK0/Leeting/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/HariK0/Leeting/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/HariK0/Leeting/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/HariK0/Leeting/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HariK0/Leeting/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/HariK0/Leeting/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Union-Find
