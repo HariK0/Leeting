@@ -1,8 +1,11 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        fir=[]
+        mapp={}
+        
         for i in range(len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]+nums[j]==target:
-                    fir=(i,j)
-        return fir
+            mapp[nums[i]]=i
+        for i in range(len(nums)):
+            comp=target-nums[i]
+            if comp in mapp and mapp[comp]!=i:
+                st=[i,mapp[comp]]
+                return st
