@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/HariK0/Leeting/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HariK0/Leeting/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/HariK0/Leeting/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 | [1331-rank-transform-of-an-array](https://github.com/HariK0/Leeting/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/HariK0/Leeting/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HariK0/Leeting/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HariK0/Leeting/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/HariK0/Leeting/tree/master/0412-fizz-buzz) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HariK0/Leeting/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/HariK0/Leeting/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/HariK0/Leeting/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/HariK0/Leeting/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Combinatorics
@@ -244,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HariK0/Leeting/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
