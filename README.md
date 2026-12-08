@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/HariK0/Leeting/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HariK0/Leeting/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/HariK0/Leeting/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/HariK0/Leeting/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/HariK0/Leeting/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 | [1331-rank-transform-of-an-array](https://github.com/HariK0/Leeting/tree/master/1331-rank-transform-of-an-array) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HariK0/Leeting/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/HariK0/Leeting/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/HariK0/Leeting/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/HariK0/Leeting/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/HariK0/Leeting/tree/master/0412-fizz-buzz) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/HariK0/Leeting/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/HariK0/Leeting/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/HariK0/Leeting/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HariK0/Leeting/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/HariK0/Leeting/tree/master/1331-rank-transform-of-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HariK0/Leeting/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
