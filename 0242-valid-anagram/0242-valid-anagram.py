@@ -2,15 +2,17 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         hash1={}
         hash2={}
-        s1=sorted(s)
-        t1=sorted(t)
-        if len(s1)!=len(t1):
+        if len(s)!=len(t):
             return False
-        for i in range(len(s1)):
-            hash1[i]=s1[i]
-        for i in range(len(t1)):
-            hash2[i]=t1[i]
-        for i in range(len(s1)):
-            if hash1[i]!=hash2[i]:
-                return False
-        return True
+        for i in range(len(s)):
+            if s[i] in hash1:
+                hash1[s[i]]+=1
+            else:
+                hash1[s[i]]=1
+        for i in range(len(t)):
+            if t[i] in hash2:
+                hash2[t[i]]+=1
+            else:
+                hash2[t[i]]=1
+        return hash1==hash2
+                
